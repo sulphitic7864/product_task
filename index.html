@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Polaris Bundle Page</title>
+    <link rel="stylesheet" href="https://unpkg.com/@shopify/polaris@11.0.0/build/esm/styles.css" />
+    <link rel="stylesheet" href="style.css" />
+    <style>
+      body {
+        padding: 20px;
+        background-color: #f6f6f7;
+        font-family: -apple-system, BlinkMacSystemFont, San Francisco, Roboto, Segoe UI,
+          Helvetica Neue, sans-serif;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="Polaris-Page">
+      <!-- Hero Banner -->
+      <div
+        style="
+          background-color: #377dff;
+          padding: 40px;
+          border-radius: 16px;
+          margin-bottom: 32px;
+          text-align: center;
+          font-weight: 600;
+          font-size: 50px;
+          line-height: 48px;
+          letter-spacing: 0px;
+        "
+      >
+        <h1 class="Polaris-DisplayText Polaris-DisplayText--sizeLarge" style="color: white">
+          Choose Bundle Type
+        </h1>
+      </div>
+
+      <!-- Two Column Section -->
+      <div class="Polaris-Page__Content">
+        <div class="Polaris-Layout Polaris-Layout--fullHeight">
+          <!-- LEFT CARD -->
+          <div class="Polaris-Layout__Section Polaris-Layout__Section--oneHalf">
+            <div class="Polaris-LegacyCard Polaris-Card" style="padding: 16px">
+              <div class="Polaris-Card__Section">
+                <p class="Polaris-Text--strong main-heading">Bundle type</p>
+
+                <div class="Polaris-LegacyStack Polaris-LegacyStack--vertical">
+                  <div class="Polaris-LegacyStack__Item">
+                    <div>
+                      <label
+                        class="Polaris-Choice Polaris-RadioButton__ChoiceLabel"
+                        for="AutomaticDiscounts"
+                      >
+                        <span class="Polaris-Choice__Control">
+                          <span class="Polaris-RadioButton">
+                            <input
+                              id="AutomaticDiscounts"
+                              name="Variants"
+                              type="radio"
+                              class="Polaris-RadioButton__Input"
+                              aria-describedby="AutomaticDiscountsHelpText"
+                              value=""
+                            />
+                            <span class="Polaris-RadioButton__Backdrop"> </span>
+                          </span>
+                        </span>
+                        <span class="Polaris-Choice__Label">
+                          <span class="Polaris-RadioButton__Label Polaris-Text--bold">
+                            Bundles by Automatic Discounts
+                            <span
+                              style="
+                                background-color: #ff8743;
+                                color: white;
+                                font-size: 10px;
+                                padding: 2px 6px;
+                                border-radius: 4px;
+                                margin-left: 6px;
+                              "
+                              >Recommended</span
+                            >
+                          </span>
+                        </span>
+                      </label>
+                      <div class="Polaris-Choice__Descriptions">
+                        <div class="Polaris-Choice__HelpText" id="AutomaticDiscountsHelpText">
+                          <span
+                            class="Polaris-Text--root Polaris-Text--subdued Polaris-Text--bodySm"
+                            >Create bundles using automatic discounts on your store.
+                            <a href="#">Learn more about automatic discounts.</a>
+                          </span>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="Polaris-LegacyStack__Item">
+                    <div>
+                      <label class="Polaris-Choice Polaris-RadioButton__ChoiceLabel" for="Variants">
+                        <span class="Polaris-Choice__Control">
+                          <span class="Polaris-RadioButton">
+                            <input
+                              id="Variants"
+                              name="Variants"
+                              type="radio"
+                              class="Polaris-RadioButton__Input"
+                              aria-describedby="VariantsHelpText"
+                              checked=""
+                              value=""
+                            />
+                            <span class="Polaris-RadioButton__Backdrop"> </span>
+                          </span>
+                        </span>
+                        <span class="Polaris-Choice__Label">
+                          <span class="Polaris-Text--root Polaris-Text--bodyMd Polaris-Text--bold"
+                            >Bundles by Variants
+                          </span>
+                        </span>
+                      </label>
+                      <div class="Polaris-Choice__Descriptions">
+                        <div class="Polaris-Choice__HelpText" id="VariantsHelpText">
+                          <span
+                            class="Polaris-Text--root Polaris-Text--subdued Polaris-Text--bodySm"
+                            >The variants of your products will act as bundles.
+                            <a href="#">Learn more about the variant system.</a></span
+                          >
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT CARD -->
+          <div class="Polaris-Layout__Section Polaris-Layout__Section--oneHalf">
+            <div class="Polaris-LegacyCard Polaris-Card" style="padding: 16px">
+              <div class="Polaris-Card__Section">
+                <p class="Polaris-Text--strong main-heading">Bundle Target</p>
+
+                <div class="Polaris-LegacyStack Polaris-LegacyStack--vertical">
+                  <div class="Polaris-LegacyStack__Item">
+                    <div>
+                      <label
+                        class="Polaris-Choice Polaris-RadioButton__ChoiceLabel"
+                        for="SpecificProduct"
+                      >
+                        <span class="Polaris-Choice__Control">
+                          <span class="Polaris-RadioButton">
+                            <input
+                              id="SpecificProduct"
+                              name="Product"
+                              type="radio"
+                              class="Polaris-RadioButton__Input"
+                              aria-describedby="AutomaticDiscountsHelpText"
+                              checked=""
+                              value=""
+                            />
+                            <span class="Polaris-RadioButton__Backdrop"> </span>
+                          </span>
+                        </span>
+                        <span class="Polaris-Choice__Label">
+                          <span
+                            class="Polaris-RadioButton__Label Polaris-Text--bodySm Polaris-Text--bold"
+                          >
+                            Specific Product
+                          </span>
+                        </span>
+                      </label>
+                    </div>
+                  </div>
+                  <div class="Polaris-LegacyStack__Item">
+                    <div>
+                      <label
+                        class="Polaris-Choice Polaris-RadioButton__ChoiceLabel"
+                        for="ProductsInCollection"
+                      >
+                        <span class="Polaris-Choice__Control">
+                          <span class="Polaris-RadioButton">
+                            <input
+                              id="ProductsInCollection"
+                              name="Product"
+                              type="radio"
+                              class="Polaris-RadioButton__Input"
+                              aria-describedby="VariantsHelpText"
+                              value=""
+                            />
+                            <span class="Polaris-RadioButton__Backdrop"> </span>
+                          </span>
+                        </span>
+                        <span class="Polaris-Choice__Label">
+                          <span class="Polaris-Text--root Polaris-Text--bodySm Polaris-Text--bold"
+                            >Products in Collection
+                          </span>
+                        </span>
+                      </label>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Product Selection Dropdown
+                <div style="margin-top: 16px">
+                  <div class="Polaris-Select">
+                    <select
+                      id=":Rq6:"
+                      class="Polaris-Select__Input"
+                      aria-invalid="false"
+                      style="border-color: #303030"
+                    >
+                      <option value="today" selected>Product One</option>
+                      <option value="yesterday">Product Two</option>
+                      <option value="lastWeek">Product Three</option>
+                    </select>
+                    <div class="Polaris-Select__Content" aria-hidden="true">
+                      <span class="Polaris-Select__SelectedOption" style="color: #645959"
+                        >Select a Product...</span
+                      >
+                      <span class="Polaris-Select__Icon">
+                        <span class="Polaris-Icon">
+                          <svg
+                            viewBox="0 0 20 20"
+                            class="Polaris-Icon__Svg"
+                            focusable="false"
+                            aria-hidden="true"
+                          >
+                            <path
+                              d="m13.53 13.03-2.646 2.647a1.25 1.25 0 0 1-1.768 0l-2.646-2.647a.75.75 0 0 1 1.06-1.06l2.47 2.47 2.47-2.47a.75.75 0 0 1 1.06 1.06Z"
+                            ></path>
+                          </svg>
+                        </span>
+                      </span>
+                    </div>
+                    <div class="Polaris-Select__Backdrop"></div>
+                  </div>
+                </div> -->
+
+                <!-- Select Product Button -->
+                <input
+                  id="productInput"
+                  class="Polaris-TextField__Input"
+                  type="text"
+                  placeholder="Select a product"
+                  readonly
+                  style="
+                    margin-top: 15px;
+                    padding: 8px;
+                    border: 1px solid #ccc;
+                    border-radius: 4px;
+                    cursor: pointer;
+                  "
+                />
+
+                <!-- Modal -->
+                <div
+                  id="productModal"
+                  style="
+                    display: none;
+                    position: fixed;
+                    top: 0;
+                    left: 0;
+                    width: 100%;
+                    height: 100%;
+                    background: rgba(0, 0, 0, 0.5);
+                    z-index: 9999;
+                    overflow-y: auto;
+                  "
+                >
+                  <div
+                    style="
+                      background: white;
+                      margin: 50px auto;
+                      max-width: 600px;
+                      border-radius: 8px;
+                      overflow: hidden;
+                    "
+                  >
+                    <!-- Modal Header -->
+                    <div
+                      class="Polaris-Box"
+                      style="
+                        display: flex;
+                        justify-content: space-between;
+                        align-items: center;
+                        padding: 16px;
+                      "
+                    >
+                      <h2 class="Polaris-Text Polaris-Text--headingMd">Select a product</h2>
+                      <button
+                        id="closeModalBtn"
+                        class="Polaris-Button Polaris-Button--plain"
+                        type="button"
+                      >
+                        <span class="Polaris-Button__Content">✕</span>
+                      </button>
+                    </div>
+
+                    <!-- Modal Content -->
+                    <div style="padding: 0 16px 16px">
+                      <div style="min-height: 450px">
+                        <div class="Polaris-LegacyCard">
+                          <div class="Polaris-LegacyCard__Section">
+                            <div class="Polaris-Box" style="display: flex; gap: 8px">
+                              <div
+                                class="Polaris-TextField Polaris-TextField--hasClearButton Polaris-TextField--focused"
+                                style="flex: 1"
+                              >
+                                <div class="Polaris-TextField__Prefix" style="padding-left: 8px">
+                                  <span
+                                    class="Polaris-Icon Polaris-Icon--colorBase Polaris-Icon--applyColor"
+                                    style="width: 16px; height: 16px"
+                                  >
+                                    <svg
+                                      viewBox="0 0 20 20"
+                                      class="Polaris-Icon__Svg"
+                                      focusable="false"
+                                      aria-hidden="true"
+                                    >
+                                      <path
+                                        d="M14.56 13.44l3.58 3.58a1 1 0 01-1.42 1.42l-3.58-3.58a7 7 0 111.42-1.42zM8 14a6 6 0 100-12 6 6 0 000 12z"
+                                      ></path>
+                                    </svg>
+                                  </span>
+                                </div>
+                                <input
+                                  id="TextField1"
+                                  placeholder="Search"
+                                  class="Polaris-TextField__Input"
+                                  type="text"
+                                  value=""
+                                />
+                                <div class="Polaris-TextField__ClearButton">
+                                  <button
+                                    type="button"
+                                    class="Polaris-Button Polaris-Button--plain Polaris-Button--iconOnly Polaris-TextField__ClearButton__Button"
+                                  >
+                                    <span class="Polaris-Button__Content">
+                                      <span class="Polaris-Icon">
+                                        <svg
+                                          viewBox="0 0 20 20"
+                                          class="Polaris-Icon__Svg"
+                                          focusable="false"
+                                          aria-hidden="true"
+                                        >
+                                          <path
+                                            d="M11.414 10l4.95-4.95a1 1 0 10-1.414-1.414L10 8.586 5.05 3.636a1 1 0 00-1.414 1.414L8.586 10l-4.95 4.95a1 1 0 101.414 1.414L10 11.414l4.95 4.95a1 1 0 001.414-1.414L11.414 10z"
+                                          ></path>
+                                        </svg>
+                                      </span>
+                                    </span>
+                                  </button>
+                                </div>
+                                <div class="Polaris-TextField__Backdrop"></div>
+                              </div>
+                              <!-- <button class="Polaris-Button Polaris-Button--outline" type="button">
+                                <span class="Polaris-Button__Content">
+                                  <span class="Polaris-Button__Text">Filter</span>
+                                </span>
+                              </button> -->
+                            </div>
+                          </div>
+                        </div>
+
+                        <ul class="Polaris-ResourceList" aria-live="polite">
+                          <li class="Polaris-ResourceItem" tabindex="0" aria-selected="false">
+                            <div
+                              class="Polaris-Box"
+                              style="
+                                display: flex;
+                                justify-content: start;
+                                align-items: center;
+                                padding: 16px;
+                                border-bottom: 1px solid gainsboro;
+                              "
+                            >
+                              <div class="Polaris-Box" style="display: flex; align-items: center">
+                                <label class="Polaris-Choice" for="Checkbox1">
+                                  <span class="Polaris-Choice__Control">
+                                    <span class="Polaris-Checkbox">
+                                      <input
+                                        id="Checkbox1"
+                                        type="checkbox"
+                                        class="Polaris-Checkbox__Input"
+                                      />
+                                      <span class="Polaris-Checkbox__Backdrop"></span>
+                                      <span class="Polaris-Checkbox__Icon">
+                                        <span
+                                          class="Polaris-Icon Polaris-Icon--colorBase Polaris-Icon--applyColor"
+                                        >
+                                          <svg
+                                            viewBox="0 0 20 20"
+                                            class="Polaris-Icon__Svg"
+                                            focusable="false"
+                                            aria-hidden="true"
+                                          >
+                                            <path
+                                              fill-rule="evenodd"
+                                              d="M8.223 13.39L4.53 9.697a1 1 0 10-1.414 1.414l4.707 4.707a1 1 0 001.414 0l9-9a1 1 0 10-1.414-1.414L8.223 13.39z"
+                                            ></path>
+                                          </svg>
+                                        </span>
+                                      </span>
+                                    </span>
+                                  </span>
+                                </label>
+                              </div>
+
+                              <div
+                                class="Polaris-InlineStack"
+                                style="
+                                  --pc-inline-stack-block-align: start;
+                                  --pc-inline-stack-wrap: wrap;
+                                  --pc-inline-stack-gap-xs: var(--p-space-300);
+                                  --pc-inline-stack-flex-direction-xs: row;
+                                  margin-right: 10px;
+                                  width: 30px;
+                                  height: 30px;
+                                "
+                              >
+                                <span
+                                  aria-label="Mae Jemison"
+                                  role="img"
+                                  class="Polaris-Avatar Polaris-Avatar--sizeMd"
+                                >
+                                  <span class="Polaris-Avatar__Initials">
+                                    <svg class="Polaris-Avatar__Svg" viewBox="0 0 40 40">
+                                      <path
+                                        fill="none"
+                                        d="M25.5 13.5C25.5 16.5376 23.0376 19 20 19C16.9624 19 14.5 16.5376 14.5 13.5C14.5 10.4624 16.9624 8 20 8C23.0376 8 25.5 10.4624 25.5 13.5Z"
+                                        stroke="currentColor"
+                                        stroke-width="2.5"
+                                      ></path>
+                                      <path
+                                        fill="none"
+                                        d="M10.3433 29.682L9.47 31.254C9.03481 32.0373 9.60125 33 10.4974 33H29.5026C30.3988 33 30.9652 32.0373 30.53 31.254L29.6567 29.682C27.7084 26.175 24.0119 24 20 24C15.9882 24 12.2916 26.175 10.3433 29.682Z"
+                                        stroke="currentColor"
+                                        stroke-width="2.5"
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                      ></path>
+                                    </svg>
+                                  </span>
+                                </span>
+                              </div>
+                              <div>
+                                <h3 class="Polaris-Text--root Polaris-Text--headingSm">Calcul 3</h3>
+                              </div>
+                            </div>
+                          </li>
+                          <li class="Polaris-ResourceItem" tabindex="0" aria-selected="false">
+                            <div
+                              class="Polaris-Box"
+                              style="
+                                display: flex;
+                                justify-content: start;
+                                align-items: center;
+                                padding: 16px;
+                                border-bottom: 1px solid gainsboro;
+                              "
+                            >
+                              <div class="Polaris-Box" style="display: flex; align-items: center">
+                                <label class="Polaris-Choice" for="Checkbox2">
+                                  <span class="Polaris-Choice__Control">
+                                    <span class="Polaris-Checkbox">
+                                      <input
+                                        id="Checkbox2"
+                                        type="checkbox"
+                                        class="Polaris-Checkbox__Input"
+                                      />
+                                      <span class="Polaris-Checkbox__Backdrop"></span>
+                                      <span class="Polaris-Checkbox__Icon">
+                                        <span
+                                          class="Polaris-Icon Polaris-Icon--colorBase Polaris-Icon--applyColor"
+                                        >
+                                          <svg
+                                            viewBox="0 0 20 20"
+                                            class="Polaris-Icon__Svg"
+                                            focusable="false"
+                                            aria-hidden="true"
+                                          >
+                                            <path
+                                              fill-rule="evenodd"
+                                              d="M8.223 13.39L4.53 9.697a1 1 0 10-1.414 1.414l4.707 4.707a1 1 0 001.414 0l9-9a1 1 0 10-1.414-1.414L8.223 13.39z"
+                                            ></path>
+                                          </svg>
+                                        </span>
+                                      </span>
+                                    </span>
+                                  </span>
+                                </label>
+                              </div>
+
+                              <div
+                                class="Polaris-InlineStack"
+                                style="
+                                  --pc-inline-stack-block-align: start;
+                                  --pc-inline-stack-wrap: wrap;
+                                  --pc-inline-stack-gap-xs: var(--p-space-300);
+                                  --pc-inline-stack-flex-direction-xs: row;
+                                  margin-right: 10px;
+                                  width: 30px;
+                                  height: 30px;
+                                "
+                              >
+                                <span
+                                  aria-label="Mae Jemison"
+                                  role="img"
+                                  class="Polaris-Avatar Polaris-Avatar--sizeMd"
+                                >
+                                  <span class="Polaris-Avatar__Initials">
+                                    <svg class="Polaris-Avatar__Svg" viewBox="0 0 40 40">
+                                      <path
+                                        fill="none"
+                                        d="M25.5 13.5C25.5 16.5376 23.0376 19 20 19C16.9624 19 14.5 16.5376 14.5 13.5C14.5 10.4624 16.9624 8 20 8C23.0376 8 25.5 10.4624 25.5 13.5Z"
+                                        stroke="currentColor"
+                                        stroke-width="2.5"
+                                      ></path>
+                                      <path
+                                        fill="none"
+                                        d="M10.3433 29.682L9.47 31.254C9.03481 32.0373 9.60125 33 10.4974 33H29.5026C30.3988 33 30.9652 32.0373 30.53 31.254L29.6567 29.682C27.7084 26.175 24.0119 24 20 24C15.9882 24 12.2916 26.175 10.3433 29.682Z"
+                                        stroke="currentColor"
+                                        stroke-width="2.5"
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                      ></path>
+                                    </svg>
+                                  </span>
+                                </span>
+                              </div>
+                              <div>
+                                <h3 class="Polaris-Text--root Polaris-Text--headingSm">Calcul 4</h3>
+                              </div>
+                            </div>
+                          </li>
+                          <li class="Polaris-ResourceItem" tabindex="0" aria-selected="false">
+                            <div
+                              class="Polaris-Box"
+                              style="
+                                display: flex;
+                                justify-content: start;
+                                align-items: center;
+                                padding: 16px;
+                                border-bottom: 1px solid gainsboro;
+                              "
+                            >
+                              <div class="Polaris-Box" style="display: flex; align-items: center">
+                                <label class="Polaris-Choice" for="Checkbox3">
+                                  <span class="Polaris-Choice__Control">
+                                    <span class="Polaris-Checkbox">
+                                      <input
+                                        id="Checkbox3"
+                                        type="checkbox"
+                                        class="Polaris-Checkbox__Input"
+                                      />
+                                      <span class="Polaris-Checkbox__Backdrop"></span>
+                                      <span class="Polaris-Checkbox__Icon">
+                                        <span
+                                          class="Polaris-Icon Polaris-Icon--colorBase Polaris-Icon--applyColor"
+                                        >
+                                          <svg
+                                            viewBox="0 0 20 20"
+                                            class="Polaris-Icon__Svg"
+                                            focusable="false"
+                                            aria-hidden="true"
+                                          >
+                                            <path
+                                              fill-rule="evenodd"
+                                              d="M8.223 13.39L4.53 9.697a1 1 0 10-1.414 1.414l4.707 4.707a1 1 0 001.414 0l9-9a1 1 0 10-1.414-1.414L8.223 13.39z"
+                                            ></path>
+                                          </svg>
+                                        </span>
+                                      </span>
+                                    </span>
+                                  </span>
+                                </label>
+                              </div>
+
+                              <div
+                                class="Polaris-InlineStack"
+                                style="
+                                  --pc-inline-stack-block-align: start;
+                                  --pc-inline-stack-wrap: wrap;
+                                  --pc-inline-stack-gap-xs: var(--p-space-300);
+                                  --pc-inline-stack-flex-direction-xs: row;
+                                  margin-right: 10px;
+                                  width: 30px;
+                                  height: 30px;
+                                "
+                              >
+                                <span
+                                  aria-label="Mae Jemison"
+                                  role="img"
+                                  class="Polaris-Avatar Polaris-Avatar--sizeMd"
+                                >
+                                  <span class="Polaris-Avatar__Initials">
+                                    <svg class="Polaris-Avatar__Svg" viewBox="0 0 40 40">
+                                      <path
+                                        fill="none"
+                                        d="M25.5 13.5C25.5 16.5376 23.0376 19 20 19C16.9624 19 14.5 16.5376 14.5 13.5C14.5 10.4624 16.9624 8 20 8C23.0376 8 25.5 10.4624 25.5 13.5Z"
+                                        stroke="currentColor"
+                                        stroke-width="2.5"
+                                      ></path>
+                                      <path
+                                        fill="none"
+                                        d="M10.3433 29.682L9.47 31.254C9.03481 32.0373 9.60125 33 10.4974 33H29.5026C30.3988 33 30.9652 32.0373 30.53 31.254L29.6567 29.682C27.7084 26.175 24.0119 24 20 24C15.9882 24 12.2916 26.175 10.3433 29.682Z"
+                                        stroke="currentColor"
+                                        stroke-width="2.5"
+                                        stroke-linecap="round"
+                                        stroke-linejoin="round"
+                                      ></path>
+                                    </svg>
+                                  </span>
+                                </span>
+                              </div>
+                              <div>
+                                <h3 class="Polaris-Text--root Polaris-Text--headingSm">Led</h3>
+                              </div>
+                            </div>
+                          </li>
+                        </ul>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <div style="margin-top: 16px; text-align: right, ba">
+                  <a
+                    href="ChooseBundle.html"
+                    class="Polaris-Button Polaris-Button--primary"
+                    style="
+                      background-color: #007bff;
+                      border-color: #007bff;
+                      color: white;
+                      transition: all 0.2s ease;
+                    "
+                    onmouseover="this.style.backgroundColor='#0069d9'; this.style.borderColor='#0062cc'"
+                    onmouseout="this.style.backgroundColor='#007bff'; this.style.borderColor='#007bff'"
+                    onmousedown="this.style.backgroundColor='#005cbf'; this.style.borderColor='#0056b3'"
+                    onmouseup="this.style.backgroundColor='#0069d9'; this.style.borderColor='#0062cc'"
+                  >
+                    Continue
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Full Width Section for Method -->
+      <div
+        class="Polaris-Layout"
+        id="method_section"
+        style="margin-top: 32px; margin-bottom: 32px; display: none"
+      >
+        <div class="Polaris-Layout__Section Polaris-Layout__Section--oneHalf">
+          <div class="Polaris-LegacyCard Polaris-Card" style="padding: 16px">
+            <p class="Polaris-Text--strong main-heading" style="margin-bottom: 15px">Method</p>
+
+            <div class="Polaris-LegacyStack Polaris-LegacyStack--vertical">
+              <!-- Radio 1: Offers creator -->
+              <div class="Polaris-LegacyStack__Item">
+                <div>
+                  <label
+                    class="Polaris-Choice Polaris-RadioButton__ChoiceLabel"
+                    for="offersCreator"
+                  >
+                    <span class="Polaris-Choice__Control">
+                      <span class="Polaris-RadioButton">
+                        <input
+                          id="offersCreator"
+                          name="method"
+                          type="radio"
+                          class="Polaris-RadioButton__Input"
+                          aria-describedby="offersCreatorHelpText"
+                          checked
+                          value="creator"
+                        />
+                        <span class="Polaris-RadioButton__Backdrop"> </span>
+                      </span>
+                    </span>
+                    <span class="Polaris-Choice__Label">
+                      <span class="Polaris-Text--root Polaris-Text--bodyMd Polaris-Text--bold"
+                        >Offers creator</span
+                      >
+                    </span>
+                  </label>
+                  <div class="Polaris-Choice__Descriptions">
+                    <div class="Polaris-Choice__HelpText" id="offersCreatorHelpText">
+                      <span class="Polaris-Text--root Polaris-Text--subdued">
+                        Set up new WideBundle offers on the product.
+                        <a href="#">Learn more about the offers creator.</a>
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Radio 2: Re-synchronize offers -->
+              <div class="Polaris-LegacyStack__Item">
+                <div>
+                  <label class="Polaris-Choice Polaris-RadioButton__ChoiceLabel" for="resyncOffers">
+                    <span class="Polaris-Choice__Control">
+                      <span class="Polaris-RadioButton">
+                        <input
+                          id="resyncOffers"
+                          name="method"
+                          type="radio"
+                          class="Polaris-RadioButton__Input"
+                          aria-describedby="resyncHelpText"
+                          value="resync"
+                        />
+                        <span class="Polaris-RadioButton__Backdrop"> </span>
+                      </span>
+                    </span>
+                    <span class="Polaris-Choice__Label">
+                      <span class="Polaris-Text--root Polaris-Text--bodyMd Polaris-Text--bold"
+                        >Re-synchronize offers</span
+                      >
+                    </span>
+                  </label>
+                  <div class="Polaris-Choice__Descriptions">
+                    <div class="Polaris-Choice__HelpText" id="resyncHelpText">
+                      <span class="Polaris-Text--root Polaris-Text--subdued">
+                        Update WideBundle with existing offers on this product.
+                        <a href="#">Learn more about the re-synchronization.</a>
+                      </span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div style="border-top: 1px solid #dfe3e8; margin: 15px 0"></div>
+
+            <!-- Conditional Checkbox -->
+            <div class="Polaris-LegacyStack__Item" id="conditionalCheckbox" style="display: block">
+              <div>
+                <label class="Polaris-Choice" for="copyCheckbox">
+                  <span class="Polaris-Choice__Control">
+                    <span class="Polaris-Checkbox">
+                      <input
+                        id="copyCheckbox"
+                        name="copyProduct"
+                        type="checkbox"
+                        class="Polaris-Checkbox__Input"
+                        aria-describedby="copyHelpText"
+                      />
+                      <span class="Polaris-Checkbox__Backdrop"></span>
+                      <span class="Polaris-Checkbox__Icon">
+                        <span class="Polaris-Icon">
+                          <svg
+                            viewBox="0 0 20 20"
+                            class="Polaris-Icon__Svg"
+                            focusable="false"
+                            aria-hidden="true"
+                          >
+                            <path
+                              d="M8.143 13.601 4.5 9.958l1.06-1.06 2.583 2.582 5.71-5.711 1.061 1.06-6.77 6.772Z"
+                            ></path>
+                          </svg>
+                        </span>
+                      </span>
+                    </span>
+                  </span>
+                  <span class="Polaris-Choice__Label">
+                    <span class="Polaris-Text--root Polaris-Text--bodyMd Polaris-Text--bold">
+                      Create offers on a copy of the selected product (optional)
+                    </span>
+                  </span>
+                </label>
+                <div class="Polaris-Choice__Descriptions">
+                  <div class="Polaris-Choice__HelpText" id="copyHelpText">
+                    <span class="Polaris-Text--root Polaris-Text--subdued">
+                      The selected product will be duplicated to test your offer ideas without
+                      affecting the original.
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const searchInput = document.getElementById("TextField1");
+      const resourceItems = document.querySelectorAll(".Polaris-ResourceItem");
+
+      searchInput.addEventListener("keyup", function () {
+        const query = searchInput.value.toLowerCase();
+
+        resourceItems.forEach((item) => {
+          const titleElement = item.querySelector("h3");
+          const titleText = titleElement ? titleElement.textContent.toLowerCase() : "";
+
+          if (titleText.includes(query)) {
+            item.style.display = "block";
+          } else {
+            item.style.display = "none";
+          }
+        });
+      });
+    });
+  </script>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", function () {
+      const input = document.getElementById("productInput");
+      const modal = document.getElementById("productModal");
+      const closeModalBtn = document.getElementById("closeModalBtn");
+
+      // Open modal on input click
+      input.addEventListener("click", () => {
+        modal.style.display = "block";
+      });
+
+      // Close modal on close button click
+      closeModalBtn.addEventListener("click", () => {
+        modal.style.display = "none";
+      });
+
+      // Handle product selection
+      const checkboxes = modal.querySelectorAll(".Polaris-Checkbox__Input");
+      checkboxes.forEach((checkbox) => {
+        checkbox.addEventListener("change", () => {
+          // Get the product name next to the checkbox
+          const productName = checkbox
+            .closest(".Polaris-ResourceItem")
+            .querySelector("h3").innerText;
+
+          // Set input value to selected product (you can enhance for multiple if needed)
+          input.value = productName;
+
+          // Optional: close modal after selection
+          modal.style.display = "none";
+
+          // Uncheck all other checkboxes to allow only one selection
+          checkboxes.forEach((cb) => {
+            if (cb !== checkbox) cb.checked = false;
+          });
+        });
+      });
+    });
+  </script>
+
+  <script>
+    const offersRadio = document.getElementById("offersCreator");
+    const resyncRadio = document.getElementById("resyncOffers");
+    const checkboxContainer = document.getElementById("conditionalCheckbox");
+    const productsInCollectionRadio = document.getElementById("ProductsInCollection");
+
+    const AutomaticDiscountsRadio = document.getElementById("AutomaticDiscounts");
+    const VariantsRadio = document.getElementById("Variants");
+    const methodSectionContainer = document.getElementById("method_section");
+
+    function updateCheckboxVisibility() {
+      checkboxContainer.style.display = offersRadio.checked ? "block" : "none";
+    }
+
+    function updateMethodSectionVisibility() {
+      methodSectionContainer.style.display = VariantsRadio.checked ? "block" : "none";
+      productsInCollectionRadio.disabled = VariantsRadio.checked ? true : false;
+    }
+
+    // Initial check
+    updateCheckboxVisibility();
+    updateMethodSectionVisibility();
+
+    // Add event listeners
+    offersRadio.addEventListener("change", updateCheckboxVisibility);
+    resyncRadio.addEventListener("change", updateCheckboxVisibility);
+
+    AutomaticDiscountsRadio.addEventListener("change", updateMethodSectionVisibility);
+    VariantsRadio.addEventListener("change", updateMethodSectionVisibility);
+
+    // ---- show selected option
+    const selectInput = document.querySelector(".Polaris-Select__Input");
+    const selectedOptionSpan = document.querySelector(".Polaris-Select__SelectedOption");
+    function updateSelectedLabel() {
+      const selectedText = selectInput.options[selectInput.selectedIndex].text;
+      selectedOptionSpan.textContent = selectedText;
+    }
+
+    // Initialize label on load
+    updateSelectedLabel();
+
+    // Update on change
+    selectInput.addEventListener("change", updateSelectedLabel);
+  </script>
+</html>
